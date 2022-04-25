@@ -21,12 +21,18 @@ The Azure Active Directory Connect synchronization services (Azure AD Connect sy
 
 # Password sync methods
 * Azure AD password hash synchronization
+
+***
 Authentication is processed by AAD and request should not be redirected to AD
 
 * Azure AD Pass-through Authentication
+
+***
 Authentication is processed by AAD but request should not be redirected to AD
 
 * Federated authentication
+
+***
 Domain is federated and the authentication is processed by local identity provider, like ADFS
 
 
