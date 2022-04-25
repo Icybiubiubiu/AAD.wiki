@@ -1,5 +1,6 @@
 # What is AAD Connect
 https://docs.azure.cn/en-us/active-directory/hybrid/how-to-connect-sync-whatis
+
 The Azure Active Directory Connect synchronization services (Azure AD Connect sync) is a main component of Azure AD Connect. It takes care of all the operations that are related to synchronize identity data between your on-premises environment and Azure AD. Azure AD Connect sync is the successor of DirSync, Azure AD Sync, and Forefront Identity Manager with the Azure Active Directory Connector configured.
 ![image](https://user-images.githubusercontent.com/61815812/165012552-fde778ad-eab6-43da-9fb3-d0378d9a7b83.png)
 
