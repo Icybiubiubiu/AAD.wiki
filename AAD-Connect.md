@@ -20,11 +20,13 @@ The Azure Active Directory Connect synchronization services (Azure AD Connect sy
 5. By default, SQL express is installed with set up which has a limit of 10GB, and if you have more than 100,000 objects use full SQL instance
 
 # Password sync methods
-> Azure AD password hash synchronization
+* Azure AD password hash synchronization
 Authentication is processed by AAD and request should not be redirected to AD
-> Azure AD Pass-through Authentication
+
+* Azure AD Pass-through Authentication
 Authentication is processed by AAD but request should not be redirected to AD
-> Federated authentication
+
+* Federated authentication
 Domain is federated and the authentication is processed by local identity provider, like ADFS
 
 
