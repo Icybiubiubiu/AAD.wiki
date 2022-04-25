@@ -5,19 +5,19 @@ The Azure Active Directory Connect synchronization services (Azure AD Connect sy
 ![image](https://user-images.githubusercontent.com/61815812/165012552-fde778ad-eab6-43da-9fb3-d0378d9a7b83.png)
 
 # Prerequisite
-  Add and verify your domain in AAD
+1. Add and verify your domain in AAD
 ![image](https://user-images.githubusercontent.com/61815812/165029799-22f6864e-0ed5-43c4-88d1-b7fb5da1cde6.png)
 
-  Domain joined Windows Server 2012R2 or later
+2. Domain joined Windows Server 2012R2 or later
 // to install AAD Connect
 
-  By default:
+3. By default:
 •	You can add 50,000 objects in AAD
 •	When you verify your domain, the limits get increased to 300,000
 
-  Global Administrator user in AAD
+4. Global Administrator user in AAD
 
-  By default, SQL express is installed with set up which has a limit of 10GB, and if you have more than 100,000 objects use full SQL instance
+5. By default, SQL express is installed with set up which has a limit of 10GB, and if you have more than 100,000 objects use full SQL instance
 
 # Password sync methods
 > Azure AD password hash synchronization
