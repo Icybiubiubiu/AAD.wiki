@@ -1,6 +1,7 @@
 
 # Issue Description#   
 Cannot use Microsoft Graph PS SDK in Mooncake.   Always hit error   AADSTS700016, the specific application was not installed in your tenant.
+
 ![image](https://user-images.githubusercontent.com/61815812/203077174-48363863-1ce4-4591-b15f-e146487e9c3a.png)
 
 # Solution#         
