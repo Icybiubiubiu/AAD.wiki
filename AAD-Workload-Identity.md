@@ -15,7 +15,7 @@ You use workload identity federation to configure an Azure AD app registration o
 ## OIDC issuer generate(here I use k8s)
 #AKS_OIDC_ISSUER="$(az aks show -n icyoidcaks -g oidcaks --query "oidcIssuerProfile.issuerUrl" -otsv)"
  
-![image](https://user-images.githubusercontent.com/61815812/203075560-8494be5f-af0a-46f3-81d1-83d26a8c1960.png)
+![image](https://user-images.githubusercontent.com/61815812/203076460-74abedcd-7116-4af7-a9f0-d18538d687d5.png)
 
  
 ## Federated identity credential create
