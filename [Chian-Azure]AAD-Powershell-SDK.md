@@ -5,7 +5,7 @@ Cannot use Microsoft Graph PS SDK in Mooncake.   Always hit error   AADSTS700016
 ![image](https://user-images.githubusercontent.com/61815812/203077174-48363863-1ce4-4591-b15f-e146487e9c3a.png)
 
 # Solution#         
-## The Microsoft Graph PowerShell app registration is not a 1P appId.  It is created as a 3P appId.  There has been no appId provisioned into         mooncake. Users should consider adding a special application registration for Mooncake.This effort will build upon the existing model used by GE - microsoftgraph/microsoft-graph-explorer-v4#955.              
+The Microsoft Graph PowerShell app registration is not a 1P appId.  It is created as a 3P appId.  There has been no appId provisioned into         mooncake. Users should consider adding a special application registration for Mooncake.This effort will build upon the existing model used by GE - microsoftgraph/microsoft-graph-explorer-v4#955.              
 ## Steps:             
 1.Register an app in your tenant     
 2.Grant permission     
