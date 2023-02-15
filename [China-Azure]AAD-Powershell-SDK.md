@@ -12,11 +12,11 @@ The Microsoft Graph PowerShell app registration is not a 1P appId.  It is creat
 3.Upload cert      
 4.Install cert in your client                  
 ## Two ways to complete login:             
-Connect-MgGraph -Scopes "User.Read.All" -ClientId "8ea6979f-b3d1-44bb-bdb2-5eac81fe8e0e" -TenantId "954ddad8-66d7-47a8-8f9f-1316152d9587" -Environment         China -UseDeviceAuthentication                  
+Connect-MgGraph -Scopes "User.Read.All" -ClientId "8ea6979f-b3d1-44bb-bdb2-5eac81fe8e0e" -TenantId "954ddad8your-tenant-idf9f-1316152d9587" -Environment         China -UseDeviceAuthentication                  
 ![image](https://user-images.githubusercontent.com/61815812/203078045-264603a7-87f1-403d-b889-37c3cb0fc676.png)
 
 Or use cert to login silently.        
-Connect-MgGraph -Environment China -AppId "8ea6979f-b3d1-44bb-bdb2-5eac81fe8e0e" -TenantId "954ddad8-66d7-47a8-8f9f-1316152d9587" -CertificateThumbprint "5AC15796AD7CCB6848B919ADE688126297229D59" -Debug    
+Connect-MgGraph -Environment China -AppId "8ea6979f-b3d1-44bb-bdb2-5eac81fe8e0e" -TenantId "954ddad8-your-tenant-id9f-1316152d9587" -CertificateThumbprint "5AC15796ADxxxxxxxxxDE688126297229D59" -Debug    
 ![image](https://user-images.githubusercontent.com/61815812/203078271-b3e1e7b5-cec2-4c2e-9227-e6dcf87880a9.png)
 
 
